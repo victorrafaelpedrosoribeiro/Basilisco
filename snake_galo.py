@@ -307,8 +307,8 @@ class Menu:
         self.galo = galo
         self.fontes = fontes
         self.fundo = self.criar_fundo()
-        self.titulo = fontes["titulo"].render("GALO COBRA", True, DESTAQUE)
-        self.sombra = fontes["titulo"].render("GALO COBRA", True, (10, 10, 14))
+        self.titulo = fontes["titulo"].render("BASILISCO", True, DESTAQUE)
+        self.sombra = fontes["titulo"].render("BASILISCO", True, (10, 10, 14))
         self.subtitulo = fontes["normal"].render("Coma o milho. Cresça. Não se morda.", True, CINZA)
 
     def criar_fundo(self):
@@ -430,7 +430,7 @@ def alternar_tela(menu):
 
 def main():
     pygame.init()
-    pygame.display.set_caption("Galo Cobra")
+    pygame.display.set_caption("Basilisco")
     tela = pygame.display.set_mode((LARGURA_TELA, ALTURA_TELA), pygame.SCALED | pygame.RESIZABLE)
     relogio = pygame.time.Clock()
 
